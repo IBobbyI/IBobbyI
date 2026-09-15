@@ -61,7 +61,7 @@ Open to learning and collaborating on interesting projects.
 
 ## SEE ALSO
 
-[Cub3d(1)](https://github.com/IBobbyI/Cub3d), [Minishell(1)](https://github.com/IBobbyI/Minishell)
+[Cub3d(1)](https://github.com/IBobbyI/Cub3d), [Minishell(1)](https://github.com/IBobbyI/Minishell), [IRC(1)](https://github.com/IBobbyI/IRC)
 
 ## AUTHOR
 
