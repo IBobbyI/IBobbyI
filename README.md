@@ -6,22 +6,6 @@
 	</tr>
 </table>
 
-<div align="center">
-
-# boschwie(1) - Profile manual
-
-</div>
-
-<p align="center">
-	<a href="#name">NAME</a> ·
-	<a href="#synopsis">SYNOPSIS</a> ·
-	<a href="#description">DESCRIPTION</a> ·
-	<a href="#focus">FOCUS</a> ·
-	<a href="#see-also">SEE ALSO</a>
-</p>
-
----
-
 ## NAME
 
 **boschwie** - systems programming student at 42 Nice
@@ -29,40 +13,57 @@
 ## SYNOPSIS
 
 ```text
-C | C++ | UNIX | algorithms | memory management
+boschwie [-c] [--cpp] [--algo] [--unix] [--docker] [--school 42-nice] [project ...]
 ```
 
 ## DESCRIPTION
 
 I study systems and low-level programming, with a focus on how software works beneath the surface.
 
-This profile contains notes, experiments, and imperfect solutions from my path through 42.
+My repositories contain notes, experiments, and imperfect solutions from my path through 42.
 
-## FOCUS
+## OPTIONS
 
-| Topic          | Description                                |
-| :------------- | :----------------------------------------- |
-| **C**          | Memory management and reusable interfaces. |
-| **C++**        | Object-oriented and generic programming.   |
-| **Algorithms** | Problem solving and complexity.            |
-| **UNIX**       | Shells, processes, files, and tooling.     |
+```text
+-c, --c         Memory management and reusable interfaces.
 
-## CURRENTLY
+--cpp           Object-oriented and generic programming.
 
-Working through 42 projects in C and C++, while learning more about Docker and UNIX systems programming.
+--algo          Problem solving and complexity.
 
-## STATUS
+--unix          Shells, processes, files, and tooling.
 
-Open to learning and collaborating on interesting projects.
+--docker        Containers and reproducible environments (in progress).
+```
 
-## CONTACT
+## NOTES
 
-[GitHub](https://github.com/IBobbyI) · [LinkedIn](https://www.linkedin.com/in/boris-schwietzer) · [bschwiet.pro@outlook.fr](mailto:bschwiet.pro@outlook.fr)
+Currently working through 42 projects in C and C++, while learning more about Docker and UNIX systems programming.
+
+## EXIT STATUS
+
+**0** if open to learning and collaborating on interesting projects.
+
+## BUGS
+
+Solutions may be imperfect. See the repositories for details.
+
+## REPORTING BUGS
+
+[LinkedIn](https://www.linkedin.com/in/boris-schwietzer) · [bschwiet.pro@outlook.fr](mailto:bschwiet.pro@outlook.fr)
 
 ## SEE ALSO
 
-[Cub3d(1)](https://github.com/IBobbyI/Cub3d), [Minishell(1)](https://github.com/IBobbyI/Minishell), [IRC(1)](https://github.com/IBobbyI/IRC)
+[**cub3d**](https://github.com/IBobbyI/Cub3d)(6), [**minishell**](https://github.com/IBobbyI/Minishell)(1), [**ircserv**](https://github.com/IBobbyI/IRC)(8)
 
 ## AUTHOR
 
-Boris Schwietzer ([@boschwie](https://github.com/IBobbyI))
+Boris Schwietzer ([@IBobbyI](https://github.com/IBobbyI), 42 login: boschwie)
+
+<table>
+	<tr>
+		<td>42 Nice</td>
+		<td align="center">December 2026</td>
+		<td align="right"><strong>BOSCHWIE(1)</strong></td>
+	</tr>
+</table>
