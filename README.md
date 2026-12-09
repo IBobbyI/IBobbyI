@@ -54,7 +54,7 @@ Solutions may be imperfect. See the repositories for details.
 
 ## SEE ALSO
 
-[**cub3d**](https://github.com/IBobbyI/Cub3d)(6), [**minishell**](https://github.com/IBobbyI/Minishell)(1), [**ircserv**](https://github.com/IBobbyI/IRC)(8)
+[**minishell**](https://github.com/IBobbyI/Minishell)(1), [**cub3d**](https://github.com/IBobbyI/Cub3d)(6), [**inception**](https://github.com/IBobbyI/Inception)(8), [**ircserv**](https://github.com/IBobbyI/IRC)(8)
 
 ## AUTHOR
 
