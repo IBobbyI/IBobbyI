@@ -48,7 +48,7 @@ My repositories contain notes, experiments, and imperfect solutions from my path
 
 ## NOTES
 
-Currently working on **ft_transcendence**, a web platform for 42 students built in a team of five: React and TypeScript on the front end, a Fastify API with PostgreSQL and Prisma on the back end, everything running in Docker.
+Currently working on **ft_transcendence**, a web platform for 42 students built as a team: React and TypeScript on the front end, a Fastify API with PostgreSQL and Prisma on the back end, everything running in Docker.
 
 ## EXIT STATUS
 
